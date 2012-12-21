@@ -1,4 +1,4 @@
-e.g.
+###Example
 
              public interface IMyService { }
              public class MyService : IMyService { }
@@ -6,7 +6,7 @@ e.g.
 
 With the default behaviour of the Automapper, it expects to find one and only one implementation of a given interface.
 
-**How do I fix this?**
+###How do I fix this?
 
 You have several options: -
 
