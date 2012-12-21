@@ -4,4 +4,4 @@ The Unity Automapper works to what I believe are the most common requirements by
 * Only one implementation of an interface is expected.
 * All interfaces that are found and have suitable concrete implementations should be added to the container.
 
-As there are times when you may want to do something different to the above, the following customisations exist. Note: All examples use the [Attribute]-based declarations. If you prefer, you can also use a fluent API (see here).
+As there are times when you may want to do something different to the above, the following customisations exist. Note: All examples use the [Attribute]-based declarations. If you prefer, you can also use a [fluent API](Customisation through the fluent api).
