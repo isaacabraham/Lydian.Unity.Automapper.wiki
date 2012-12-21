@@ -14,3 +14,5 @@ Takes in a set of types and wires them up.
 
           container.AutomapAssemblies(typeof(IMyService), typeof(MyService); // explicit
           container.AutomapAssemblies(Assembly.GetExecutingAssembly().GetTypes()) // all types in this assembly.
+
+Both methods also offer an override that takes in an instance of a MappingOptions object. This object contains further guidance on how the Automapper behaves in certain circumstances; see elsewhere in this wiki for details on it.
