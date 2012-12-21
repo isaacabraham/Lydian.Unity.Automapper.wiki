@@ -2,7 +2,7 @@ The Unity Automapper has a very simple API surface. To automatically map the typ
 
 1. Download the nuget package for Unity Automapper.
 
-`Install-Package Lydian.Unity.Automapper`
+        Install-Package Lydian.Unity.Automapper
 
 2. Add a using statement to your bootstrapper class where you create your Unity Container.
 
