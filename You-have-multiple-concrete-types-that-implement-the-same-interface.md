@@ -1,10 +1,11 @@
+###Situation
+With the default behaviour of the Automapper, it expects to find one and only one implementation of a given interface. If you have several concrete types that map to an interface, it will throw a `DuplicateMappingException`.
+
 ###Example
 
              public interface IMyService { }
              public class MyService : IMyService { }
              public class MyOtherService : IMyService { }
-
-With the default behaviour of the Automapper, it expects to find one and only one implementation of a given interface.
 
 ###How do I fix this?
 
