@@ -1,6 +1,5 @@
-###Situation
+###Scenario
 With the default behaviour of the Automapper, it expects to find one and only one implementation of a given interface. If you have several concrete types that map to an interface, it will throw a `DuplicateMappingException`.
-
 ###Example
 
              public interface IMyService { }
@@ -8,7 +7,6 @@ With the default behaviour of the Automapper, it expects to find one and only on
              public class MyOtherService : IMyService { }
 
 ###How do I fix this?
-
 You have several options: -
 
 1. If you intend to only use one of these implementations at runtime, mark the other one with the `[DoNotMap]` attribute (or fluent equivalent).
