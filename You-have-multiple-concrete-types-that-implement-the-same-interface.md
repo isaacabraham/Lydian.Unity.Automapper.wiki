@@ -1,5 +1,3 @@
-##You have multiple concrete types that implement the same interface.
-
 e.g.
 
              public interface IMyService { }
