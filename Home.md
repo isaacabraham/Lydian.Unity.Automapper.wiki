@@ -13,6 +13,7 @@ The Unity Automapper providers the ability to automatically map type registratio
    * [[Policy Injection]]
    * [[Customisation through Attributes]]
    * [[Customisation through the Fluent API]]
+* [[Exceptions]]
 * [[Guidance Behaviours]]
    * [[Multiple By Default]]
    * [[Automatic Collection Registration]]
