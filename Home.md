@@ -4,6 +4,7 @@ The Unity Automapper providers the ability to automatically map type registratio
 
 * [[Main features of the Unity Automapper]]
 * [[Quickstart]]
+* [[The Unity Automapper API]]
 * [[Customising the Automapper]]
    * [[Singletons]]
    * [[Ignoring Types]]
