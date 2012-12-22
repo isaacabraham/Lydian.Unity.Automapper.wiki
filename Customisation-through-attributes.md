@@ -3,9 +3,9 @@ One of the two mechanisms for customisation of the Automapper is through decorat
 
              [Multimap, PolicyInjection]
              public interface ICommand { }
-             [MapAs("Backup")
+             [MapAs("Backup")]
              class BackupCommand : ICommand { }
-             [MapAs("Quit")
+             [MapAs("Quit")]
              class CloseApplicationCommand : ICommand { }
 
 This registers two concretes to the `ICommand` interface, both with customised named mappings, whilst registering them to take part in policy injection.
