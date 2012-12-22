@@ -8,8 +8,8 @@ As there are times when you may want to do something different to the above, the
 
    * [[Singletons]]
    * [[Ignoring Types]]
-   * [[Named Mappings]]
    * [[Multimaps]]
+   * [[Named Mappings]]
    * [[Policy Injection]]
    * [[Customisation through Attributes]]
    * [[Customisation through the Fluent API]]
