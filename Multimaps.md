@@ -1,0 +1,26 @@
+Multimaps are a powerful feature that allow you to easily include multiple implementations of the same interface into Unity. This is particularly useful for a number of situations: -
+
+* provider-style behaviour in your system where you may have many providers of a given interface.
+* pub-sub style patterns
+* easily implementing the Command pattern
+
+If you have several implementations of the same type, Unity allows you to register them all as "named registrations". This means in addition to the type mapping, you must register the mapping with a unique name, e.g.:
+
+                        container.Register<IMyCommand, ShutdownCommand>("First");
+                        container.Register<IMyCommand, PrintCommand>("Second");
+
+                        // Gets back both ShutdownCommand and PrintCommand
+                        IEnumerable<ICommand> commands = container.ResolveAll<ICommand>();
+
+Unity Automapper supports this type of behaviour by simply marking your interface as a Multimap: -
+
+                        [Multimap]
+                        public interface ICommand { }
+                        public class ShutdownCommand : ICommand { }
+                        public class PrintCommand : ICommand { }
+
+                        // Assume all three types live in MyAssembly
+                        container.AutomapAssemblies("MyAssembly");
+                        var commands = container.ResolveAll<IMyCommand>();
+
+Note that this customisation exists on the interface, not concrete implementation,
