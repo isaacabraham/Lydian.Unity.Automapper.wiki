@@ -1,4 +1,13 @@
-One of the two mechanisms for customisation of the Automapper is through decorating types with attributes, such as `[Multimap]`, `[Singleton]` etc. etc.
+One of the two mechanisms for customisation of the Automapper is through decorating types with attributes, such as `[Multimap]`, `[Singleton]` etc. etc. e.g.
+
+             [Multimap, PolicyInjection]
+             public interface ICommand { }
+             [MapAs("Backup")
+             class BackupCommand : ICommand { }
+             [MapAs("Quit")
+             class CloseApplicationCommand : ICommand { }
+
+This registers two concretes to the ICommand interface, both with customised named mappings, whilst registering them to take part in policy injection.
 
 There are several benefits to this approach: -
 
