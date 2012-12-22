@@ -14,6 +14,7 @@ This registers two concretes to the `ICommand` interface, both with customised n
 * Declarative style is clear to see
 * Easy to identify customisations for a specific type
 * Easy to apply
+* Extremely lightweight
 
 ###Drawbacks
 * Customisations scattered throughout codebase so hard to identify all customisations in a single place
