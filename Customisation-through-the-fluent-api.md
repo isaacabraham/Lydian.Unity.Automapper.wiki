@@ -12,6 +12,6 @@ The fluent API allows you to have all of your customisations placed in one (or m
             }
         }
 
-The config above mirrors that of the [attribute-based customisation sample][Customisation through attributes], so you can compare and constract the two.
+The config above mirrors that of the [[attribute-based customisation sample]][Customisation through attributes], so you can compare and constract the two.
 
 Typically you will create one 
