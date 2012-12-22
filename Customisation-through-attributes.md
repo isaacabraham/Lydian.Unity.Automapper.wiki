@@ -19,3 +19,4 @@ This registers two concretes to the `ICommand` interface, both with customised n
 ###Drawbacks
 * Customisations scattered throughout codebase so hard to identify all customisations in a single place
 * Application types "polluted" with / coupled to customisation attributes
+* Overuse on single types / methods can become difficult to read.
