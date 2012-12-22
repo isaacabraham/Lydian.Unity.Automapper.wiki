@@ -17,4 +17,4 @@ There are several benefits to this approach: -
 
 Criticisms of this approach: -
 * Customisations scattered throughout codebase
-* Classes "polluted" with customisation attributes
+* Application types "polluted" with / coupled to customisation attributes
