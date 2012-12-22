@@ -1,5 +1,5 @@
 ###Overview
-The fluent API allows you to have all of your customisations placed in one (or many) classes that return a collection of customisations. This class must simply implement the `IAutomapperConfigProvider` interface.
+The fluent API allows you to have all of your customisations placed in one (or many) classes that return a collection of customisations. This class must simply implement the `IAutomapperConfigProvider` interface; when you call the Automapper, as long as the provider is in the set of types / assemblies that you supply, the provider will be called.
 
         class MyCAutomapperConfigProvider : IAutomapperConfigProvider
         {
@@ -14,4 +14,4 @@ The fluent API allows you to have all of your customisations placed in one (or m
 
 The config above mirrors that of the [attribute customisation sample](Customisation-through-attributes), so you can compare and constract the two.
 
-Typically you will create one 
+Typically I would recommend that you create one mapping per assembly, although you can of course elect to make a single file for your entire solution, assuming that the assembly that this file resides in has a reference to all other assemblies.
