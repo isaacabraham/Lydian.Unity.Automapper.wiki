@@ -11,5 +11,7 @@ As there are times when you may want to do something different to the above, the
    * [[Multimaps]]
    * [[Named Mappings]]
    * [[Policy Injection]]
+
+There are two different mechanisms in which to customisations to the Automapper: -
    * [[Customisation through Attributes]]
    * [[Customisation through the Fluent API]]
