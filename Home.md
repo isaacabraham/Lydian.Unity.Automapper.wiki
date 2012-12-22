@@ -6,7 +6,7 @@ The Unity Automapper providers the ability to automatically map type registratio
 * [[Quickstart]]
 * [[The Unity Automapper API]]
 * [[Customising the Automapper]]
-* [[Exceptions]]
 * [[Default Behaviours]]
+* [[Exceptions]]
 * [[Version History]]
 * [[Future Plans]]
