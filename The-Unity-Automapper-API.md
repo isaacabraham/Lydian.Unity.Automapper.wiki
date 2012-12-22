@@ -5,7 +5,7 @@ Takes in a set of assembly names, searches out all types in those assemblies, an
 
             container.AutomapAssemblies("MyFirstAssembly", "MySecondAssembly", "MyThirdAssembly");
 
-In the example above, MyFirstAssembly main contain many interfaces whose implementations live inside MySecondAssembly and MyThirdAssembly. Unity Autmapper makes no distinction between the source of those types - it unions them all together and treats them as an single set.
+In the example above, MyFirstAssembly main contain many interfaces whose implementations live inside MySecondAssembly and MyThirdAssembly. Unity Automapper makes no distinction between the source of those types - it concatenates them all together and treats them as an single set.
 
 ###AutomapTypes
 Takes in a set of types and wires them up.
