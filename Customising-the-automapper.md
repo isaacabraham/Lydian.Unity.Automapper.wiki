@@ -2,8 +2,8 @@ The Unity Automapper works to what I believe are the most common requirements by
 
 * Registrations use the transcient lifetime manager i.e. every call to Unity to resolve an type will create a new instance of that type.
 * Only one implementation of an interface is expected. If more are found, an exception is thrown.
-* All interfaces that are found and have suitable concrete implementations should be added to the container.
-* All registrations do not take part in Policy Injection.
+* All interfaces that are found and have suitable concrete implementations will be added to the container.
+* Registrations do not take part in Policy Injection.
 
 There are times when you may want to do something different to the above on a case-by-case basis.  There are two different mechanisms in which to customisations to the Automapper: -
    * [[Customisation through Attributes]]
