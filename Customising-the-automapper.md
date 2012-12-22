@@ -9,7 +9,7 @@ There are times when you may want to do something different to the above on a ca
    * [[Customisation through Attributes]]
    * [[Customisation through the Fluent API]]
 
-The following customisations exist. Note: All the examples use `[Attributes]`. All attributes have fluent API equivalents.
+The following customisations exist. Note: All the examples use `[Attributes]`, but all have fluent API equivalents.
    * [[Singletons]]
    * [[Ignoring Types]]
    * [[Multimaps]]
