@@ -16,4 +16,4 @@ Takes in a set of types and wires them up.
           container.AutomapAssemblies(Assembly.GetExecutingAssembly().GetTypes()) // all types in this assembly.
 
 ###Overrides
-Both methods also offer an override that takes in an instance of a MappingOptions object. This object contains further guidance on how the Automapper behaves in certain circumstances; see [here](Guidance-Behaviours) for details on it.
+Both methods also offer an override that takes in an instance of a MappingOptions object. This object contains further guidance on how the Automapper behaves in certain circumstances; see [here](Default Behaviours) for details on it.
