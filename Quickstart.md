@@ -10,4 +10,4 @@ The Unity Automapper has a very simple API surface. To automatically map the typ
         var container = new UnityContainer();
         container.AutomapAssemblies("MyFirstAssembly", "MySecondAssembly");
 
-That's it! The automapper will interrogate those assemblies, find matching interface / concrete type implementations, wire them up and place them into Unity.
+That's it! The automapper will interrogate those assemblies, find matching interface / concrete type implementations, wire them up and register them into Unity.
