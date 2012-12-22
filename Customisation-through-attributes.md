@@ -11,10 +11,10 @@ One of the two mechanisms for customisation of the Automapper is through decorat
 This registers two concretes to the `ICommand` interface, both with customised named mappings, whilst registering them to take part in policy injection.
 
 ###Benefits###
-* Declarative style is clear
-* Customisations live on their types so clear to see
+* Declarative style is clear to see
+* Easy to identify customisations for a specific type
 * Easy to apply
 
 ###Drawbacks
-* Customisations scattered throughout codebase
+* Customisations scattered throughout codebase so hard to identify all customisations in a single place
 * Application types "polluted" with / coupled to customisation attributes
