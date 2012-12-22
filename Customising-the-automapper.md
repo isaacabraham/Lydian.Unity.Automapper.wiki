@@ -6,7 +6,7 @@ The Unity Automapper works to what I believe are the most common requirements by
 * Registrations do not take part in Policy Injection.
 
 There are times when you may want to do something different to the above on a case-by-case basis.  There are two different mechanisms in which to customisations to the Automapper can take place: -
-   * [[Customisation through use of Attributes]]
+   * [[Customisation through Attributes]]
    * [[Customisation through the Fluent API]]
 
 The following customisations exist. Note: All the examples use `[Attributes]`, but all have fluent API equivalents.
