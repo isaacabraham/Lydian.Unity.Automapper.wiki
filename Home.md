@@ -8,7 +8,5 @@ The Unity Automapper providers the ability to automatically map type registratio
 * [[Customising the Automapper]]
 * [[Exceptions]]
 * [[Guidance Behaviours]]
-   * [[Multiple By Default]]
-   * [[Automatic Collection Registration]]
 * [[Version History]]
 * [[Future Plans]]
