@@ -1,5 +1,5 @@
 ###Scenario
-With the default behaviour of the Automapper, it expects to find one and only one implementation of a given interface. If you have several concrete types that map to an interface, it will throw a `DuplicateMappingException`.
+By default, the Automapper expects to find one and only one implementation of a given interface. If you have several concrete types that map to an interface, it will throw a `DuplicateMappingException`.
 ###Example
 
              public interface IMyService { }
