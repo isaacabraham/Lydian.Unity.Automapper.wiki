@@ -14,3 +14,7 @@ There are several benefits to this approach: -
 * Declarative style is clear
 * Customisations live on their types so clear to see
 * Easy to apply
+
+Criticisms of this approach: -
+* Customisations scattered throughout codebase
+* Classes "polluted" with customisation attributes
