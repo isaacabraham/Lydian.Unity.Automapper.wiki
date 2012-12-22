@@ -1,4 +1,4 @@
-The main API consists of a single static class: `Lydian.Unity.Automapper.Mapper`. It contains two public extension methods on the `IUnityContainer`, each with two overrides: -
+The main API consists of a single static class: `Lydian.Unity.Automapper.Mapper`. It contains two public extension methods on the `IUnityContainer`: -
 
 ###AutomapAssemblies
 Takes in a set of assembly names, searches out all types in those assemblies, and wires them up.
