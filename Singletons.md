@@ -9,4 +9,4 @@ If you wish, you can mark an interface as a Singleton. This will instruct the Au
            
            // a and b are the same object.
 
-Note that interfaces, not concretes should be marked as singletons.
+Note that this customisation operates only over interfaces.
