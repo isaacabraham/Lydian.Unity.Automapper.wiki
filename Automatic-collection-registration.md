@@ -22,7 +22,9 @@ Then the command runner: -
                  }
              }
 
-Note how we have had to add a dependency to the container itself and then call ResolveAll explicitly in order to retrieve the set of commands. First we perform mapping with the behaviour: -
+Note how we have had to add a dependency to the container itself and then call ResolveAll explicitly in order to retrieve the set of commands.
+
+This is where ACR comes in. First we perform automapping but this time with the behaviour: -
 
                 container.AutomapAssemblies(new MappingOptions(MappingBehaviours.AutomaticCollectionRegistration), "MyAssembly");
 
