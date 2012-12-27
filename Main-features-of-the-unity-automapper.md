@@ -1,6 +1,6 @@
 The Unity Automapper's main features include: -
 
-* **Simplifies your production code**. Automapper replaces all of your boilerplate XML / CS / VB mapping code with a single call to the Automapper.
+* **Simplifies your production code**. Automapper replaces all of your boilerplate XML / CS / VB mapping code by inferring all mappings based on interface-concrete implementations. There's no restriction on naming conventions etc.
 * **Easy to use**. For many scenarios, you can be up and running with an existing application with just a couple of lines of code.
 * **Flexible**. allows optional behaviour guidance to override default settings as and when required.
 * Inbuilt support for Unity Policy Injection.
