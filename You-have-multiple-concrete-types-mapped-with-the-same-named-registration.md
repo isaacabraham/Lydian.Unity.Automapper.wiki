@@ -7,4 +7,4 @@ Unity will simply overwrite named registrations with the latest one it gets (kin
 
 ###How do I fix this?
 1. Change the explicit named mapping to something else.
-2. Use the implicit [[MultimapByDefault behaviour]], which will automatically generate registration names based on the concrete type being mapped.
+2. Use the implicit [MultimapByDefault behaviour](Multimap-by-default), which will automatically generate registration names based on the concrete type being mapped.
