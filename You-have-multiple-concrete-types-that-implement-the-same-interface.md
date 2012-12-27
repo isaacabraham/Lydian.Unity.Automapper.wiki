@@ -1,5 +1,6 @@
 ###Scenario
-By default, the Automapper expects to find one and only one implementation of a given interface. If you have several concrete types that map to an interface, it will throw a `DuplicateMappingException`.
+Unity will simply overwrite an existing inteface-concrete registration with the latest one it gets (kind of a "last past the post" behaviour). To prevent accidentally overwriting mappings, if the Automapper finds two concrete mappings for the same interface without a named registration supplied, it throws an exception.
+
 ###Example
 
     public interface IMyService { }
