@@ -38,4 +38,4 @@ With ACR turned on, the command runner class can be simplified as follows: -
         }
     }
 
-Essentially, the Automapper creates an IEnumerable<T> collection which yields out the results of ResolveAll<T>(), and registers that type itself into Unity.
+Essentially, the Automapper creates an `IEnumerable<T>` collection which yields out the results of `ResolveAll<T>()`, and registers that type itself into Unity.
