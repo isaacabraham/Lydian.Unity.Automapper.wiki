@@ -12,7 +12,7 @@ Takes in a set of types and wires them up.
 
     using System.Reflection;
 
-    container.AutomapAssemblies(typeof(IMyService), typeof(MyService); // explicit
+    container.AutomapAssemblies(typeof(IMyService), typeof(MyService)); // explicit
     container.AutomapAssemblies(Assembly.GetExecutingAssembly().GetTypes()) // all types in this assembly.
 
 ###Overrides
