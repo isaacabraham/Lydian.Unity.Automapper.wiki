@@ -1,7 +1,7 @@
 Multimaps are a powerful feature that allow you to easily include multiple implementations of the same interface into Unity. This is particularly useful for a number of situations: -
 
 * provider-style behaviour in your system where you may have many providers of a given interface.
-* pub-sub style patterns
+* pub-sub or visitor patterns
 * easily implementing the Command pattern
 
 If you have several implementations of the same type, Unity allows you to register them all as "named registrations". This means in addition to the type mapping, you must register the mapping with a unique name, e.g.:
