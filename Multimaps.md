@@ -12,6 +12,7 @@ If you have several implementations of the same type, Unity allows you to regist
     // Gets back both ShutdownCommand and PrintCommand
     IEnumerable<ICommand> commands = container.ResolveAll<ICommand>();
 
+This allows an extremely flexible, decoupled architecture where you can write driver routines that operate over multiple types independently of the implementation of those types.
 Unity Automapper supports this type of behaviour by simply marking your interface as a Multimap: -
 
     // Attributes
@@ -28,4 +29,4 @@ Unity Automapper supports this type of behaviour by simply marking your interfac
     container.AutomapAssemblies("MyAssembly");
     var commands = container.ResolveAll<IMyCommand>();
 
-Note that this customisation exists on the interface, not concrete implementation,
+Note that this customisation exists on the interface, not concrete implementations.
