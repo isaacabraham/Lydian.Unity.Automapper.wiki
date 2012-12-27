@@ -13,6 +13,10 @@ The Automapper simplifies this in two ways. Firstly, it automatically turns on t
     interface IMyService { }
     class MyService : IMyService { }
 
+    // Fluent alternative
+    AutomapperConfig.Create()
+                    .AndUsePolicyInjectionFor(typeof(IMyService));
+
     container.AutomapAssemblies("MyAssembly");
 
     // Interception Extension has now been enabled.
