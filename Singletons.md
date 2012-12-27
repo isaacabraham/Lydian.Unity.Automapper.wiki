@@ -1,4 +1,4 @@
-If you wish, you can mark an interface as a Singleton. This will instruct the Automapper to register the mapping using the `ContainerControllerLifetimeManager`, which in effect acts as a Singleton.
+If you wish, you can mark an interface as a Singleton. This will instruct the Automapper to register the mapping using Unity's `ContainerControllerLifetimeManager`, which in effect acts as a Singleton.
 
     // Attributes
     [Singleton]
