@@ -9,11 +9,11 @@ Policy Injection is a powerful mechanism in Unity to perform decoration and comp
 
 The Automapper simplifies this in two ways. Firstly, it automatically turns on the InterceptionExtension if required. Secondly, it replaces the need to do step 4 by simply marking the interface that you wish to participate in Policy Injection with the `[PolicyInjection]` attribute e.g.
 
-               [PolicyInjection]
-               interface IMyService { }
-               class MyService : IMyService { }
+    [PolicyInjection]
+    interface IMyService { }
+    class MyService : IMyService { }
 
-               container.AutomapAssemblies("MyAssembly");
+    container.AutomapAssemblies("MyAssembly");
 
-               // Interception Extension has now been enabled.
-               // IMyService is now registered to MyService using the PolicyInjectionBehavior and InterfaceInterceptor.
+    // Interception Extension has now been enabled.
+    // IMyService is now registered to MyService using the PolicyInjectionBehavior and InterfaceInterceptor.
