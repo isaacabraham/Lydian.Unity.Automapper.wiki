@@ -1,3 +1,4 @@
+### Overview
 The Unity Automapper works to what I believe are the most common requirements by default. These are: -
 
 * Registrations use the transcient lifetime manager i.e. every call to Unity to resolve an type will create a new instance of that type.
@@ -5,7 +6,7 @@ The Unity Automapper works to what I believe are the most common requirements by
 * All interfaces that are found and have suitable concrete implementations will be added to the container.
 * Registrations do not take part in Policy Injection.
 
-### Mechanisms
+### Ways of applying customisations
 There are times when you may want to do something different to the above on a case-by-case basis.  There are two different mechanisms in which to customisations to the Automapper can take place: -
    * [[Customisation through Attributes]]
    * [[Customisation through the Fluent API]]
