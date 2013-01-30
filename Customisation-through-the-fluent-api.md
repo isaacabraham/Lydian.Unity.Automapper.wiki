@@ -12,7 +12,7 @@ The fluent API allows you to have all of your customisations placed in one (or m
        }
     }
 
-The config above mirrors that of the [attribute customisation sample](Customisation-through-attributes), so you can compare and constract the two.
+The config above mirrors that of the [attribute customisation sample](Customisation-through-attributes), so you can compare and contrast the two.
 
 Typically I would recommend that you create one mapping per assembly, although you can of course elect to make a single file for your entire solution, assuming that the assembly that this file resides in has a reference to all other assemblies.
 
