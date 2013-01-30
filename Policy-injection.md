@@ -1,6 +1,6 @@
 Policy Injection is a powerful mechanism in Unity to perform decoration and composition style patterns, encouraging separation of concerns and reusability. However, it can be somewhat difficult to implement. There are several steps to enable policy injection in Unity: -
 
-1. Ensure that the Interception Extension has been loaded into Unity.
+1. Ensure that the `InterceptionExtension` has been loaded into Unity.
 2. Create a call handler that implements the `ICallHandler` interface.
 3. Create a policy that applies the call handler under certain circumstances (or use the `HandlerAttribute`).
 4. Ensure that you register any types that you want to partake in Policy Injection with two `InjectionMembers`: -
