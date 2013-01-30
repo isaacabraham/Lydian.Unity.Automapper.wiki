@@ -27,4 +27,4 @@ If you want more control over what name a type is registered into Unity as, you 
     container.AutomapAssemblies ("SampleApplication");
                               
     // some time later we want to get back the backup command
-    var backupCommand = container.Resolve("Foo");
+    var backupCommand = container.Resolve<ICommand>("Foo");
