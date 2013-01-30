@@ -29,4 +29,4 @@ Unity Automapper supports this type of behaviour by simply marking your interfac
     container.AutomapAssemblies("MyAssembly");
     var commands = container.ResolveAll<IMyCommand>();
 
-Note that this customisation exists on the interface, not concrete implementations.
+By default, the full name of the type is used for the registration name. Note that this customisation exists on the interface, not concrete implementations.
