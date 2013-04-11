@@ -1,4 +1,4 @@
-Automatic Collection Registration (ACR) is an enhancement on top of Multimaps that allows even easier access to collections of registrations, and is activated by using the `AutomaticCollectionRegistration` `MappingBehaviour`. Let's start with the following command pattern: -
+Automatic Collection Registration (ACR) is an enhancement on top of Multimaps that allows even easier access to collections of registrations, and is activated by using the `AutomaticCollectionRegistration MappingBehaviour`. Let's start with the following command pattern: -
 
     [Multimap]
     public interface ICommand { }
