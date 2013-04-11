@@ -1,3 +1,5 @@
+###Version 1.3.1.0
+[PolicyInjection] attribute or fluent call is now optional. Simply decorating a type with any CallHandler attribute will turn on policy injection. It's not obsolete because you may manually create policies that do you use CallHandlerAttributes.
 ###Version 1.3.0.0
 Fluent API
 ###Version 1.2.0.0
