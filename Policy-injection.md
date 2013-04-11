@@ -22,7 +22,7 @@ container.AutomapAssemblies("MyAssembly");
 ```
 3. If you are using call handlers through another mechanism than through HandlerAttributes e.g. creating policies manually on the Container to act upon many classes simultaneously, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
 ```
-// First we create a policy to turn apply the ArgumentNotNullHandler to all public methods
+// First we create a policy to turn apply the ArgumentNotNullHandler to all public methods on all types that are registered for policy injection.
 container.Configure<Interception>()
          .AddPolicy("NullArgumentChecking")
          .AddCallHandler<ArgumentNotNullHandler>()
