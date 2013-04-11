@@ -18,7 +18,9 @@ interface IMyService { }
 class MyService : IMyService { }
 
 container.AutomapAssemblies("MyAssembly");
+
 // IMyService is now registered to MyService using the PolicyInjectionBehavior and InterfaceInterceptor.
+// MyService will now get the ArgumentNotNullHandler applied to all IMyService methods.
 ```
 3. If you are using call handlers through another mechanism than through HandlerAttributes e.g. creating policies manually on the Container to act upon many classes simultaneously, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
 ```
