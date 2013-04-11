@@ -11,7 +11,6 @@ The Automapper simplifies this in three ways: -
 
 1. It automatically turns on the InterceptionExtension if required.
 2. If you apply any attributes that derive from HandlerAttribute on a type, it will automatically turn on Policy Injection for that type. You do not need to mark it with Policy Injection.
-
 ```
 [NullArgumentCheck] // An attribute that derives from HandlerAttribute.
 interface IMyService { }
@@ -20,9 +19,7 @@ class MyService : IMyService { }
 container.AutomapAssemblies("MyAssembly");
 // IMyService is now registered to MyService using the PolicyInjectionBehavior and InterfaceInterceptor.
 ```
-
 3. If you are using call handlers through another mechanism than through HandlerAttributes e.g. creating policies manually on the Container, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
-
 ```
 // Attribute
 [PolicyInjection]
