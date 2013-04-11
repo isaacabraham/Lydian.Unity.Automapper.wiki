@@ -22,6 +22,7 @@ container.AutomapAssemblies("MyAssembly");
 ```
 
 3. If you are using call handlers through another mechanism than through HandlerAttributes e.g. creating policies manually on the Container, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
+
 ```
 // Attribute
 [PolicyInjection]
