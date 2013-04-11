@@ -7,7 +7,11 @@ Policy Injection is a powerful mechanism in Unity to perform decoration and comp
     * `InjectionBehaviour<PolicyInjectionBehaviour>`
     * `Interceptor<InterfaceInterceptor>`
 
-The Automapper simplifies this in two ways. Firstly, it automatically turns on the InterceptionExtension if required. Secondly, it replaces the need to do step 4 by simply marking the interface that you wish to participate in Policy Injection as follows: e.g.
+The Automapper simplifies this in three ways: -
+
+1. It automatically turns on the InterceptionExtension if required.
+2. If you apply any attributes that derive from HandlerAttribute on a type, it will automatically turn on Policy Injection for that type. You do not need to mark it with Policy Injection.
+3. If you are using call handlers through another mechanism that the HandlerAttribute e.g. creating policies manually on the Container, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
 
     // Attribute
     [PolicyInjection]
