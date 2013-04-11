@@ -10,7 +10,7 @@ Policy Injection is a powerful mechanism in Unity to perform decoration and comp
 The Automapper simplifies this in three ways: -
 
 1. It automatically turns on the `InterceptionExtension` if required.
-2. If you apply any attributes that derives from HandlerAttribute on a type, it will automatically turn on Policy Injection for that type. You do not need to mark it with Policy Injection.
+2. If you apply any attributes that derives from `HandlerAttribute` on a type, it will automatically turn on Policy Injection for that type. _You do not have to explicitly mark the type in any way for policy injection_.
 ```
 [NullArgumentCheck] // An attribute that derives from HandlerAttribute.
 interface IMyService { }
@@ -19,7 +19,7 @@ class MyService : IMyService { }
 container.AutomapAssemblies("MyAssembly");
 // IMyService is now registered to MyService using the PolicyInjectionBehavior and InterfaceInterceptor.
 ```
-3. If you are using call handlers through another mechanism than through HandlerAttributes e.g. creating policies manually on the Container, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
+3. If you are using call handlers through another mechanism than through HandlerAttributes e.g. creating policies manually on the Container to act upon many classes simultaneously, then marking the interface that you wish to participate in Policy Injection as follows will automatically carry out step 4 above e.g.
 ```
 // Attribute
 [PolicyInjection]
