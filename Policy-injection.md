@@ -9,7 +9,7 @@ Policy Injection is a powerful mechanism in Unity to perform decoration and comp
 
 The Automapper simplifies this in three ways: -
 
-1. It automatically turns on the InterceptionExtension if required.
+1. It automatically turns on the `InterceptionExtension` if required.
 2. If you apply any attributes that derives from HandlerAttribute on a type, it will automatically turn on Policy Injection for that type. You do not need to mark it with Policy Injection.
 ```
 [NullArgumentCheck] // An attribute that derives from HandlerAttribute.
