@@ -29,13 +29,13 @@ container.AutomapAssemblies(new MappingOptions(MappingBehaviours.AutomaticCollec
 
 class CommandRunner
 {
-     [Dependency]
-     public IEnumerable<ICommand> Commands { get; set; }
+   [Dependency]
+   public IEnumerable<ICommand> Commands { get; set; }
                  
-     public void RunAll() {
-         foreach (var command in commands)
-             command.Execute();
-     }
+   public void RunAll() {
+      foreach (var command in commands)
+         command.Execute();
+   }
 }
 ```
 Essentially, the Automapper creates an `IEnumerable<T>` collection which yields out the results of `ResolveAll<T>()`, and registers that type itself into Unity.
