@@ -10,7 +10,7 @@ namespace SampleApplication
      container.AutomapAssemblies ("SampleApplication");
                               
      // some time later we want to get back the backup command
-     var backupCommand = container.Resolve("SampleApplication.BackupCommand");
+     var backupCommand = container.Resolve(typeof(ICommand), "SampleApplication.BackupCommand");
 }
 ```
 If you want more control over what name a type is registered into Unity as, you can you the `[MapAs]` attribute e.g.
@@ -26,5 +26,6 @@ AutomapperConfig.Create()
 container.AutomapAssemblies ("SampleApplication");
 
 // some time later we want to get back the backup command
-var backupCommand = container.Resolve<ICommand>("Foo");
+var backupCommand = container.Resolve(typeof(ICommand), "Foo");
+
 ```
