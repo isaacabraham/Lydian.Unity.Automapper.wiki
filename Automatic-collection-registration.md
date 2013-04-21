@@ -10,13 +10,14 @@ container.AutomapAssemblies("MyAssembly");
 
 class CommandRunner
 {
-     [Dependency] public IUnityContainer Container { get; set; }
+   [Dependency]
+   public IUnityContainer Container { get; set; }
       
-     public void RunAll() {
-         var commands = Container.ResolveAll<ICommand>();
-         foreach (var command in commands)
-             command.Execute();
-     }
+   public void RunAll() {
+      var commands = Container.ResolveAll<ICommand>();
+      foreach (var command in commands)
+      command.Execute();
+   }
 }
 ```
 Note how we have had to add a dependency to the container itself and then call `ResolveAll` explicitly in order to retrieve the set of commands. This is where ACR comes in.
