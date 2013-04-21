@@ -2,11 +2,11 @@
 Unity will simply overwrite an existing inteface-concrete registration with the latest one it gets (kind of a "last past the post" behaviour). To prevent accidentally overwriting mappings, if the Automapper finds two concrete mappings for the same interface without a named registration supplied, it throws an exception.
 
 ###Example
-
-    public interface IMyService { }
-    public class MyService : IMyService { }
-    public class MyOtherService : IMyService { }
-
+```
+public interface IMyService { }
+public class MyService : IMyService { }
+public class MyOtherService : IMyService { } // also maps to IMyService
+```
 ###How do I fix this?
 You have several options: -
 
