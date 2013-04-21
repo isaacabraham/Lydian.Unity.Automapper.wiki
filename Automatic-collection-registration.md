@@ -10,8 +10,7 @@ container.AutomapAssemblies("MyAssembly");
 
 class CommandRunner
 {
-     [Dependency]
-     public IUnityContainer Container { get; set; }
+     [Dependency] public IUnityContainer Container { get; set; }
       
      public void RunAll() {
          var commands = Container.ResolveAll<ICommand>();
