@@ -20,7 +20,7 @@ If you want more control over what name a type is registered into Unity as, you 
 
 // Fluent alternative
 AutomapperConfig.Create()
-                 .AndUseNamedMappingFor(typeof(BackupCommand), "Foo");
+                .AndUseNamedMappingFor(typeof(BackupCommand), "Foo");
 
 // in bootstrapper
 container.AutomapAssemblies ("SampleApplication");
