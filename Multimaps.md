@@ -15,13 +15,13 @@ IEnumerable<ICommand> commands = container.ResolveAll<ICommand>();
 This allows an extremely flexible, decoupled architecture where you can write driver routines that operate over multiple types independently of the implementation of those types.
 Unity Automapper supports this type of behaviour by simply marking your interface as a Multimap: -
 ```
-// Attributes
+// Using attributes
 [Multimap]
 public interface ICommand { }
 public class ShutdownCommand : ICommand { }
 public class PrintCommand : ICommand { }
 
-// Fluent
+// Alternatively using the fluent API
 AutomapperConfig.Create()
                 .AndUseMultimappingFor(typeof(ICommand));
 
