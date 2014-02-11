@@ -13,7 +13,7 @@ There are times when you may want to do something different to the above on a ca
 
 ### Complete list of customisations
 The following customisations exist: -
-   * [[Singletons]]
+   * [[LfetimeManagers]]
    * [[Ignoring Types]]
    * [[Multimaps]]
    * [[Named Mappings]]
