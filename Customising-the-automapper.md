@@ -13,7 +13,7 @@ There are times when you may want to do something different to the above on a ca
 
 ### Complete list of customisations
 The following customisations exist: -
-   * [[LfetimeManagement]]
+   * [[Lifetime Managers]]
    * [[Ignoring Types]]
    * [[Multimaps]]
    * [[Named Mappings]]
