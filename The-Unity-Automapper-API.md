@@ -13,7 +13,7 @@ Takes in a set of types and wires them up.
 using System.Reflection;
 
 container.AutomapTypes(typeof(IMyService), typeof(MyService)); // explicit
-container.AutomapTypesAssembly.GetExecutingAssembly().GetTypes()) // all types in this assembly.
+container.AutomapTypes(Assembly.GetExecutingAssembly().GetTypes()) // all types in this assembly.
 ```
 ###Overrides
 Both methods also offer an override that takes in an instance of a `MappingOptions` object. This object contains further guidance on how the Automapper behaves in certain circumstances; see [here](Default Behaviours) for details on it.
