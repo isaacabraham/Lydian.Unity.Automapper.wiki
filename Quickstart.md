@@ -5,7 +5,7 @@ The Unity Automapper has a very simple API surface. To automatically map the typ
 Install-Package Lydian.Unity.Automapper
 ```
 3. Add a single using statement and call the `AutomapAssemblies()` extension method on the container, providing the names of the assemblies to map.
-```
+```csharp
 using Lydian.Unity.Automapper;
 var container = new UnityContainer();
 container.AutomapAssemblies("MyFirstAssembly", "MySecondAssembly");
