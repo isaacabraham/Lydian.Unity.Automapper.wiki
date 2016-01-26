@@ -1,6 +1,6 @@
 ###Overview
 One of the two mechanisms for customisation of the Automapper is through decorating types with attributes, such as `[Multimap]`, `[Singleton]` etc. etc. e.g.
-```
+```csharp
 [Multimap, PolicyInjection] public interface ICommand { }
 [MapAs("Backup")]           class BackupCommand : ICommand { }
 [MapAs("Quit")]             class CloseApplicationCommand : ICommand { }
