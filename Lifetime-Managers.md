@@ -2,13 +2,15 @@ One of the main features of any IoC container is to externalise the control of t
 
 To apply a specific type of Lifetime Manager onto an interface, simply decorate it with the CustomLifetimeManager attribute: -
 
-    // The implementation of IMyService will be bound to the HierarchicalLifetimeManager.
-    [CustomLifetimeManager(typeof(HierarchicalLifetimeManager))]
-    public interface IMyService { }
+```csharp
+// The implementation of IMyService will be bound to the HierarchicalLifetimeManager.
+[CustomLifetimeManager(typeof(HierarchicalLifetimeManager))]
+public interface IMyService { }
+```
 
 ### Singletons
 As it is so common, if you wish, you can quickly mark an interface as a Singleton, which will instruct the Automapper to register the mapping using Unity's `ContainerControlledLifetimeManager`, which in effect acts as a Singleton.
-```
+```csharp
 // Attributes
 [Singleton]
 public interface IMyService { }
