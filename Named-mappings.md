@@ -1,5 +1,5 @@
 If you are using multimaps, concrete types are by default registered into Unity with their FullName as the name of the registration e.g. 
-```
+```csharp
 namespace SampleApplication
 {            
      [Multimap]
@@ -14,7 +14,7 @@ namespace SampleApplication
 }
 ```
 If you want more control over what name a type is registered into Unity as, you can you the `[MapAs]` attribute e.g.
-```
+```csharp
 [Multimap]     interface IMyCommand { }
 [MapAs("Foo")] class BackupCommand : IMyCommand { }
 
