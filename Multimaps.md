@@ -5,7 +5,7 @@ Multimaps are a powerful feature that allow you to easily include multiple imple
 * easily implementing the Command pattern
 
 If you have several implementations of the same type, Unity allows you to register them all as "named registrations". This means in addition to the type mapping, you must register the mapping with a unique name, e.g.:
-```
+```csharp
 container.RegisterType<IMyCommand, ShutdownCommand>("First");
 container.RegisterType<IMyCommand, PrintCommand>("Second");
 
@@ -14,7 +14,7 @@ IEnumerable<ICommand> commands = container.ResolveAll<ICommand>();
 ```
 This allows an extremely flexible, decoupled architecture where you can write driver routines that operate over multiple types independently of the implementation of those types.
 Unity Automapper supports this type of behaviour by simply marking your interface as a Multimap: -
-```
+```csharp
 // Using attributes
 [Multimap]
 public interface ICommand { }
