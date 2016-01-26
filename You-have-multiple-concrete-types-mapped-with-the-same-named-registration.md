@@ -1,7 +1,7 @@
 ###Scenario
 Unity will simply overwrite named registrations with the latest one it gets (kind of a "last past the post" behaviour). To prevent accidentally missing mappings, if the Automapper finds two mappings for the same interface with the same name, it throws an exception.
 ###Example
-```
+```csharp
 public interface IMyService { }
 [MapAs("Foo")] public class MyService : IMyService { }
 [MapAs("Foo")] public class MyOtherService : IMyService { } // "Foo" is duplicated.
