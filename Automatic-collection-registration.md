@@ -1,11 +1,11 @@
 Automatic Collection Registration (ACR) is an enhancement on top of Multimaps that allows even easier access to collections of registrations, and is activated by using the `AutomaticCollectionRegistration MappingBehaviour`. Let's start with the following command pattern: -
-```
+```csharp
 [Multimap] public interface ICommand { }
 class BackupCommand : ICommand { }
 class QuitCommand : ICommand { }
 ```
 Let's assume we wanted a simple CommandRunner class that would iterate through all commands and execute them in order. By default, the only way to access collections of registration in Unity is via the call to ResolveAll(). Let's also assume that the above commands have been registered into Unity as multimaps: -
-```
+```csharp
 container.AutomapAssemblies("MyAssembly");
 
 class CommandRunner
@@ -24,7 +24,7 @@ Note how we have had to add a dependency to the container itself and then call `
 
 With ACR turned on, the command runner class can be simplified as follows: -
 
-```
+```csharp
 container.AutomapAssemblies(new MappingOptions(MappingBehaviours.AutomaticCollectionRegistration), "MyAssembly");
 
 class CommandRunner
